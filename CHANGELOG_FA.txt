@@ -1,0 +1,35 @@
+Ray Booster v1.0.0 — Source package v6
+=======================================
+
+Added:
+- Gameplay test session start/stop.
+- Two-second telemetry snapshots while the session is active.
+- Up to 2,500 samples kept in memory.
+- Session duration and samples included in the exported diagnostic report.
+
+Recommended diagnostic procedure:
+1. Open Ray Booster and wait for the initial readings.
+2. Start the game-session test.
+3. Play PUBG for 10–15 minutes, or until the FPS drop occurs.
+4. Return to Ray Booster and stop the test.
+5. Export the text report and share it for analysis.
+
+Technical limitations:
+- Keep the app alive during the test; Android may restrict background execution.
+- CPU load is system-wide, not PUBG-only.
+- The app cannot guarantee access to all CPU/GPU clocks, SoC temperatures, PUBG FPS or graphics preset.
+- The FPS selector is a target label only; it does not force FPS.
+- No root, overclocking, thermal-limit modification, game-file changes or anti-cheat bypass.
+
+Build requirements:
+- Android Studio, Android SDK Platform 35, Build Tools 35.0.0.
+- JDK 17+ and Gradle 8.9 compatible with Android Gradle Plugin 8.7.3.
+- Open project folder, Gradle Sync, Build > Build APK(s).
+
+APK status:
+- This package is Android source code only.
+- No APK has been generated or installation-tested in this environment.
+
+Application ID: com.raybooster.app
+Version: 1.0.0
+minSdk 26 / targetSdk 35
